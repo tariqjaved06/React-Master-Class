@@ -1,13 +1,19 @@
-# ⚛️ React Master Class
+<div align="center">
 
-A hands-on, project-based course that takes you from React fundamentals to advanced patterns, performance optimization, and production-ready apps.
+# React Masterclass
 
-![React](https://img.shields.io/badge/React-18+-61DAFB?logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-5+-646CFF?logo=vite&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+A collection of React practice modules and small applications.
 
----
+<sub>React · Vite · JavaScript</sub>
+
+</div>
+
+## At a glance
+
+| Area | Details |
+| --- | --- |
+| Project example | Explore the [Recipe Finder](Recipe_Finder/Recipe_Finder/) and its search, filtering, and recipe components. |
+| Get started | Run each project from its own folder beside its `package.json`. |
 
 ## 📖 About
 
